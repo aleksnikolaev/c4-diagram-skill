@@ -1,6 +1,6 @@
-# C4 Diagram Skill for Claude Code
+# C4 Diagram Skill for Claude Code and Codex
 
-Generate [C4 Container diagrams](https://c4model.com/) (Simon Brown's standard) as editable `.drawio` files directly from Claude Code conversations.
+Generate [C4 Container diagrams](https://c4model.com/) (Simon Brown's standard) as editable `.drawio` files directly from a Claude Code or Codex conversation.
 
 ## What It Does
 
@@ -35,7 +35,7 @@ Claude generates a `.drawio` file you can open and edit in [draw.io](https://app
 
 ## Installation
 
-### Option 1 — install as a plugin (recommended)
+### Claude Code — install as a plugin (recommended)
 
 Type these inside Claude Code:
 
@@ -50,9 +50,25 @@ The `owner/repo` shorthand clones over SSH. If you don't have SSH keys set up on
 /plugin marketplace add https://github.com/aleksnikolaev/c4-diagram-skill.git
 ```
 
-To pull updates later: `/plugin marketplace update c4-diagram-skill`
+To update later, run both commands in a terminal, then start a new session:
 
-### Option 2 — copy the skill by hand
+```bash
+claude plugin marketplace update c4-diagram-skill
+claude plugin update c4-diagram@c4-diagram-skill
+```
+
+### Codex — install as a plugin
+
+Codex reads the same plugin files, no separate version needed. In a terminal:
+
+```bash
+codex plugin marketplace add aleksnikolaev/c4-diagram-skill
+codex plugin add c4-diagram@c4-diagram-skill
+```
+
+Start a new session, then type `$` and pick `c4-diagram`, or just describe your system.
+
+### Claude Code — copy the skill by hand
 
 The skill lives in `skills/c4-diagram/`. Copy **that directory**, not the repository root — `SKILL.md` has to sit directly inside the skill folder.
 
@@ -76,7 +92,7 @@ Either way you should end up with `SKILL.md` at `~/.claude/skills/c4-diagram/SKI
 
 ### Using it
 
-Run `/c4-diagram` in Claude Code, or just describe your system — Claude loads the skill on its own when a diagram would help.
+Run `/c4-diagram` in Claude Code or pick `c4-diagram` after `$` in Codex. You can also just describe your system: the skill loads on its own when a diagram would help.
 
 ## File Structure
 
