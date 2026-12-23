@@ -1,6 +1,6 @@
 {
   "name": "c4-diagram",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "Generate C4 Container diagrams (Simon Brown standard) as editable .drawio XML files",
   "author": {
     "name": "Alex Nikolaev",

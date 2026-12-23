@@ -70,14 +70,14 @@ Start a new session, then type `$` and pick `c4-diagram`, or just describe your 
 
 ### Claude Code — copy the skill by hand
 
-The skill lives in `skills/c4-diagram/`. Copy **that directory**, not the repository root — `SKILL.md` has to sit directly inside the skill folder.
+The skill lives in `plugins/c4-diagram/skills/c4-diagram/`. Copy **that directory**, not the repository root — `SKILL.md` has to sit directly inside the skill folder.
 
 Personal install, available in all your projects:
 
 ```bash
 git clone https://github.com/aleksnikolaev/c4-diagram-skill.git
 mkdir -p ~/.claude/skills
-cp -r c4-diagram-skill/skills/c4-diagram ~/.claude/skills/c4-diagram
+cp -r c4-diagram-skill/plugins/c4-diagram/skills/c4-diagram ~/.claude/skills/c4-diagram
 ```
 
 Single project only:
@@ -85,7 +85,7 @@ Single project only:
 ```bash
 git clone https://github.com/aleksnikolaev/c4-diagram-skill.git
 mkdir -p .claude/skills
-cp -r c4-diagram-skill/skills/c4-diagram .claude/skills/c4-diagram
+cp -r c4-diagram-skill/plugins/c4-diagram/skills/c4-diagram .claude/skills/c4-diagram
 ```
 
 Either way you should end up with `SKILL.md` at `~/.claude/skills/c4-diagram/SKILL.md` (or `.claude/skills/c4-diagram/SKILL.md`).
@@ -99,18 +99,24 @@ Run `/c4-diagram` in Claude Code or pick `c4-diagram` after `$` in Codex. You ca
 ```
 c4-diagram-skill/
 ├── .claude-plugin/
-│   ├── marketplace.json            # Marketplace catalog entry
-│   └── plugin.json                 # Plugin manifest
-├── skills/
-│   └── c4-diagram/
-│       ├── SKILL.md                # Main skill definition
-│       └── references/
-│           ├── element-templates.md    # XML templates for each C4 element
-│           ├── drawio-template.md      # Base .drawio file structure
-│           └── legend-template.md      # Legend XML template
+│   └── marketplace.json                # Marketplace catalog entry
+├── plugins/
+│   └── c4-diagram/                     # The plugin: everything that gets installed
+│       ├── .claude-plugin/
+│       │   ├── plugin.json             # Plugin manifest
+│       │   └── icon.png
+│       ├── skills/
+│       │   └── c4-diagram/
+│       │       ├── SKILL.md            # Main skill definition
+│       │       └── references/
+│       │           ├── element-templates.md    # XML templates for each C4 element
+│       │           ├── drawio-template.md      # Base .drawio file structure
+│       │           └── legend-template.md      # Legend XML template
+│       ├── LICENSE
+│       └── README.md
 ├── examples/
-│   ├── ecommerce-example.drawio    # Example output
-│   └── ae-pipeline-c4-en.png       # Rendered example
+│   ├── ecommerce-example.drawio        # Example output
+│   └── ae-pipeline-c4-en.png           # Rendered example
 ├── LICENSE
 └── README.md
 ```
