@@ -166,4 +166,5 @@ Follow Simon Brown's C4 model constraints:
 - **NO `mxgraph.c4.*` shapes** — they require the C4 shape library which is NOT loaded by default in draw.io. Use built-in shapes: `shape=actor` for persons, `shape=cylinder3` for databases
 - **NO arrows crossing unrelated containers** — rearrange layout so every arrow has a clear path between source and target
 - **NO labels without `labelBackgroundColor=#ffffff`** — naked labels become unreadable when crossing other elements
+- **NO arrows through a person's name** — connections going down from a person start at the bottom of the label cell (`person_1_label`), not at the actor
 - **NO stripping labels to fix overlap** — if a label overlaps a container, fix the layout or offset, never remove information

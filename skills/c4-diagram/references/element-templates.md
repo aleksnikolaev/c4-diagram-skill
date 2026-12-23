@@ -27,6 +27,7 @@ XML templates for each C4 element type. Copy and modify coordinates, IDs, and la
 - **Actor size:** 40 x 60px (compact stickman)
 - **Label:** separate text cell, centered below actor, 220px wide
 - **Shape:** `shape=actor` (built-in, always available)
+- **Connections downward:** attach them to the label (`source="person_1_label"`, `exitX=0.5;exitY=1`), not to the actor. An arrow leaving the bottom of the actor runs through the person's name
 
 ## Container (Application / Service)
 
@@ -77,7 +78,7 @@ XML templates for each C4 element type. Copy and modify coordinates, IDs, and la
 ```xml
 <mxCell id="boundary_1"
   value="System Name [Software System]"
-  style="rounded=1;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#444444;strokeWidth=2;dashed=1;fontSize=16;fontStyle=1;verticalAlign=top;align=left;spacingLeft=10;spacingTop=10;fontColor=#444444;"
+  style="rounded=1;arcSize=4;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#444444;strokeWidth=2;dashed=1;fontSize=16;fontStyle=1;verticalAlign=top;align=left;spacingLeft=10;spacingTop=10;fontColor=#444444;"
   vertex="1" parent="1">
   <mxGeometry x="60" y="250" width="800" height="400" as="geometry"/>
 </mxCell>
@@ -85,7 +86,7 @@ XML templates for each C4 element type. Copy and modify coordinates, IDs, and la
 
 - **Fill:** none (transparent)
 - **Stroke:** `#444444`, dashed, width 2
-- **Label:** top-left, bold
+- **Label:** top-left, bold. If an arrow enters the boundary there, use `align=right;spacingRight=10` so the arrow does not cross the title
 - **Size:** calculated to enclose all children with 40px padding
 
 ## Connection (Synchronous)

@@ -74,7 +74,7 @@ Place the legend in the bottom-right corner of the diagram. Adjust x/y based on 
   value="External System"
   style="text;html=1;fontSize=11;fontColor=#333333;align=left;verticalAlign=middle;"
   vertex="1" parent="1">
-  <mxGeometry x="1334" y="820" width="120" height="20" as="geometry"/>
+  <mxGeometry x="1334" y="820" width="100" height="20" as="geometry"/>
 </mxCell>
 
 <!-- Sync arrow -->
@@ -83,15 +83,15 @@ Place the legend in the bottom-right corner of the diagram. Adjust x/y based on 
   style="endArrow=blockThin;endFill=1;strokeColor=#404040;"
   edge="1" parent="1">
   <mxGeometry relative="1" as="geometry">
-    <mxPoint x="1470" y="758" as="sourcePoint"/>
-    <mxPoint x="1520" y="758" as="targetPoint"/>
+    <mxPoint x="1436" y="758" as="sourcePoint"/>
+    <mxPoint x="1480" y="758" as="targetPoint"/>
   </mxGeometry>
 </mxCell>
 <mxCell id="legend_sync_label"
   value="Synchronous"
   style="text;html=1;fontSize=11;fontColor=#333333;align=left;verticalAlign=middle;"
   vertex="1" parent="1">
-  <mxGeometry x="1524" y="748" width="90" height="20" as="geometry"/>
+  <mxGeometry x="1486" y="748" width="90" height="20" as="geometry"/>
 </mxCell>
 
 <!-- Async arrow -->
@@ -100,15 +100,15 @@ Place the legend in the bottom-right corner of the diagram. Adjust x/y based on 
   style="endArrow=blockThin;endFill=1;strokeColor=#404040;dashed=1;dashPattern=5 5;"
   edge="1" parent="1">
   <mxGeometry relative="1" as="geometry">
-    <mxPoint x="1470" y="782" as="sourcePoint"/>
-    <mxPoint x="1520" y="782" as="targetPoint"/>
+    <mxPoint x="1436" y="782" as="sourcePoint"/>
+    <mxPoint x="1480" y="782" as="targetPoint"/>
   </mxGeometry>
 </mxCell>
 <mxCell id="legend_async_label"
   value="Asynchronous"
   style="text;html=1;fontSize=11;fontColor=#333333;align=left;verticalAlign=middle;"
   vertex="1" parent="1">
-  <mxGeometry x="1524" y="772" width="90" height="20" as="geometry"/>
+  <mxGeometry x="1486" y="772" width="90" height="20" as="geometry"/>
 </mxCell>
 ```
 
