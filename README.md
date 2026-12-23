@@ -33,7 +33,19 @@ Claude generates a `.drawio` file you can open and edit in [draw.io](https://app
 
 ## Installation
 
-### Claude Code — install as a plugin (recommended)
+### Claude Code — install from the plugin directory (recommended)
+
+In a terminal:
+
+```bash
+claude plugin install c4-diagram@anthropic-plugin-directory
+```
+
+In the Claude app, sign in, open the [C4 Diagram page](https://claude.ai/customize/plugins/id/accf9092-d43d-44b6-9a5e-9fe4cec7533b%40anthropic-plugin-directory?via=directory) and select **Add**.
+
+If the plugin is not found, update Claude Code or install from GitHub as described below. One install is enough: if you already have the plugin from GitHub, keep it.
+
+### Claude Code — install from GitHub
 
 Type these inside Claude Code:
 
