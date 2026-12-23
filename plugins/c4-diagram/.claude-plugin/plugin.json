@@ -6,7 +6,10 @@
     "name": "Alex Nikolaev",
     "url": "https://github.com/aleksnikolaev"
   },
+  "icon": "./.claude-plugin/icon.png",
   "repository": "https://github.com/aleksnikolaev/c4-diagram-skill",
+  "documentationUrl": "https://github.com/aleksnikolaev/c4-diagram-skill#readme",
+  "supportUrl": "https://github.com/aleksnikolaev/c4-diagram-skill/issues",
   "license": "MIT",
   "keywords": [
     "c4-model",
